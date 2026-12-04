@@ -2,7 +2,7 @@
 
 # Tresor · local credentials on Windows
 
-**[Open the published Windows release](https://github.com/Juri-Halveth/halveth-tresor/releases/latest).** The badge below identifies the source version. Check the unsigned executable's published SHA-256 and the [security model](docs/security-model.md) before use.
+**[Open the current Windows download](https://github.com/Juri-Halveth/halveth-tresor/releases/latest).** On 4 December 2026 the published executable was [version 1.8.0](https://github.com/Juri-Halveth/halveth-tresor/releases/tag/v1.8.0). The source version at this revision is 1.8.1. Check the unsigned executable's published SHA-256 and the [security model](docs/security-model.md) before use.
 
 **Your complete access, sealed in one local vault.**
 
