@@ -2,7 +2,7 @@
 
 # Tresor – локальное хранение учётных данных в Windows
 
-**[Открыть опубликованный выпуск для Windows](https://github.com/Juri-Halveth/halveth-tresor/releases/latest).** EXE-файл не подписан. Перед использованием проверьте опубликованную SHA-256 и [модель безопасности](docs/security-model.md).
+**[Скачать текущий выпуск для Windows](https://github.com/Juri-Halveth/halveth-tresor/releases/latest).** На 4 декабря 2026 года опубликованный EXE-файл имел [версию 1.8.0](https://github.com/Juri-Halveth/halveth-tresor/releases/tag/v1.8.0). Версия исходного кода в этой редакции — 1.8.1. EXE-файл не подписан. Перед использованием проверьте опубликованную SHA-256 и [модель безопасности](docs/security-model.md).
 
 **Краткий путеводитель по проекту · EN / RU**
 

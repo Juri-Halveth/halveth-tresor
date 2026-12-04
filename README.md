@@ -5,7 +5,7 @@
 Passwörter, Schlüssel und Verbindungsdaten in einer verschlüsselten lokalen Datei
 verwalten — mit Suche, Zwischenablage und einem gesondert aufzubewahrenden Recovery-Key.
 
-**[Veröffentlichten Windows-Release öffnen](https://github.com/Juri-Halveth/halveth-tresor/releases/latest).** Die Versionsmarke unten bezeichnet den Quellstand.
+**[Aktuellen Windows-Download öffnen](https://github.com/Juri-Halveth/halveth-tresor/releases/latest).** Am 4. Dezember 2026 war die EXE als [Version 1.8.0](https://github.com/Juri-Halveth/halveth-tresor/releases/tag/v1.8.0) veröffentlicht. Der Quellstand dieses Änderungsstands ist 1.8.1.
 Die EXE ist derzeit nicht code-signiert; Installationsvoraussetzungen und SHA-256-Prüfung stehen [unten](#in-einer-minute-zum-passenden-einstieg).
 
 [Sicherheitsmodell](docs/security-model.md) · [Technische Anleitung auf Englisch](README.en.md) · [HALVETH Starship Lab (optional)](https://juri-halveth.github.io/universum/)
