@@ -77,7 +77,8 @@ Historische MIT-Fassungen und neuere HALVETH-PIRL-Beiträge sind in der
 [Lizenzkarte](LICENSES.md) nach Pfad und Version zugeordnet. Frühere Berechtigungen
 und die [Drittanbieterhinweise](THIRD-PARTY-LICENSES.md) bleiben erhalten.
 
-Zusammenarbeit: [juri@halveth.de](mailto:juri@halveth.de) ·
-Sicherheitsmeldungen: [security@halveth.de](mailto:security@halveth.de)
+## Kontakt
 
-Projektleitung: Juri / HALVETH · Entwicklung mit KI-Unterstützung.
+Ich bin Juri und entwickle Tresor mit KI-Unterstützung als Teil von HALVETH.
+Für Fragen zum Projekt erreichst du mich unter [info@halveth.de](mailto:info@halveth.de).
+Bitte nutze bei Sicherheitsproblemen den [vertraulichen Meldeweg](SECURITY.md).

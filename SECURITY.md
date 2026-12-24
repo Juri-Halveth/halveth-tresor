@@ -15,11 +15,7 @@ Security work targets the current 1.8.x source line (the inspected application v
 
 Please report security issues privately. Do not open a public GitHub issue, pull request, or discussion for a suspected vulnerability, because that discloses the problem before a fix is available.
 
-To report, open a private GitHub Security Advisory:
-
-https://github.com/Juri-Halveth/halveth-tresor/security/advisories/new
-
-If private reporting is available for your account, use that channel. Otherwise contact **security@halveth.de** to arrange a suitable private transfer before sharing sensitive details. Do not include real vaults or credentials.
+Use [private reporting on GitHub](https://github.com/Juri-Halveth/halveth-tresor/security/advisories/new) if available. Otherwise, email [info@halveth.de](mailto:info@halveth.de) with the subject “Tresor security report” to arrange a private channel. Keep technical details, vault files and credentials out of that email.
 
 ### What to include
 
