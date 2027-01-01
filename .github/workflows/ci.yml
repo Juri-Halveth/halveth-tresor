@@ -124,7 +124,7 @@ jobs:
           $actual = (Get-FileHash dist/Tresor.exe -Algorithm SHA256).Hash
           if ($actual -ne $expected) { throw 'Release artifact hash mismatch' }
       - name: Publish GitHub Release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           body_path: RELEASE_NOTES.md
           fail_on_unmatched_files: true
